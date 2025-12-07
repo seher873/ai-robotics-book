@@ -1,12 +1,27 @@
-# [PROJECT_NAME] Constitution
+<!--
+Sync Impact Report:
+
+- Version change: Initial creation -> 0.0.1
+- List of modified principles: "All code runnable" (added)
+- Added sections: Project Overview, Core Principles (partial), Governance (partial), Document Details (partial) - filled from template.
+- Removed sections: None, template was filled.
+- Templates requiring updates:
+    - .specify/templates/plan-template.md: ⚠ pending (Constitution Check section needs to reference the new principle explicitly)
+    - .specify/templates/spec-template.md: ✅ updated (implicitly, as requirements generation will now be influenced by "All code runnable")
+    - .specify/templates/tasks-template.md: ✅ updated (implicitly, as task generation will now be influenced by "All code runnable")
+- Follow-up TODOs:
+    - TODO(RATIFICATION_DATE): Original adoption date in .specify/memory/constitution.md
+    - Remaining [PRINCIPLE_X_NAME] and [PRINCIPLE_X_DESCRIPTION] placeholders.
+    - Remaining [SECTION_2_NAME], [SECTION_2_CONTENT], [SECTION_3_NAME], [SECTION_3_CONTENT] placeholders.
+-->
+# AI Book Project Constitution
 <!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
+### All code runnable
 <!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+All code committed to the repository must be immediately executable, testable, and free of syntax errors or broken dependencies. This ensures continuous integration and rapid feedback cycles.
 
 ### [PRINCIPLE_2_NAME]
 <!-- Example: II. CLI Interface -->
@@ -19,19 +34,15 @@
 <!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
 
 ### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
 [PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
 
 ### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
 [PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
 
 ### [PRINCIPLE_6_NAME]
 
 
-[PRINCIPLE__DESCRIPTION]
+[PRINCIPLE_6_DESCRIPTION]
 
 ## [SECTION_2_NAME]
 <!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
@@ -47,9 +58,17 @@
 
 ## Governance
 <!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+### Versioning
+The constitution follows semantic versioning (MAJOR.MINOR.PATCH).
+- **MAJOR**: Backward incompatible governance/principle removals or redefinitions.
+- **MINOR**: New principle/section added or materially expanded guidance.
+- **PATCH**: Clarifications, wording, typo fixes, non-semantic refinements.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### Amendment Procedure
+Amendments to this constitution require a consensus of Project Maintainers and must be proposed via a formal change request.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
+### Compliance
+All project activities and decisions must align with the principles outlined in this document. Regular compliance reviews will be conducted by Project Leads.
+
+**Version**: 0.0.1 | **Ratified**: TODO(RATIFICATION_DATE): Original adoption date | **Last Amended**: 2025-12-07
 <!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
